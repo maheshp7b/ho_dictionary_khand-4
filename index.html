@@ -4,16 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>हो शब्दकोश — अ से ए व क खंड (4-Language)</title>
-  <!-- Website Image & Shortcut Icon -->
+  <!-- Website Image & Shortcut Icon (Local GitHub File) -->
   <meta name="theme-color" content="#2d4a2b" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <link id="site-icon" rel="icon" type="image/png" href="https://i.ibb.co/tpHNjKcw/1795879562315.png" />
-  <link id="apple-icon" rel="apple-touch-icon" href="https://i.ibb.co/tpHNjKcw/1795879562315.png" />
+  <link id="site-icon" rel="icon" type="image/png" href="./1795879562315.png" />
+  <link id="apple-icon" rel="apple-touch-icon" href="./1795879562315.png" />
   <link id="pwa-manifest" rel="manifest" />
   <script>
     (function () {
-      const iconUrl = "https://i.ibb.co/tpHNjKcw/1795879562315.png";
+      const iconUrl = "./1795879562315.png";
       const siteIcon = document.getElementById("site-icon");
       const appleIcon = document.getElementById("apple-icon");
       if (siteIcon) siteIcon.href = iconUrl;
@@ -27,8 +27,8 @@
         background_color: "#2d4a2b",
         theme_color: "#2d4a2b",
         icons: [
-          { src: iconUrl, sizes: "192x192", type: "image/jpeg", purpose: "any maskable" },
-          { src: iconUrl, sizes: "512x512", type: "image/jpeg", purpose: "any maskable" }
+          { src: iconUrl, sizes: "192x192", type: "image/png", purpose: "any maskable" },
+          { src: iconUrl, sizes: "512x512", type: "image/png", purpose: "any maskable" }
         ]
       };
 
@@ -384,14 +384,22 @@
         <p class="subtitle">वारंग क्षिति (WC) • हो देवनागरी • English • हिन्दी</p>
       </div>
       <div class="header-center-logo">
-        <img src="https://i.ibb.co/tpHNjKcw/1795879562315.png" alt="हो शब्दकोश लोगो" />
+        <img
+          src="./1795879562315.png"
+          alt="हो शब्दकोश लोगो"
+          draggable="false"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        />
+        <div style="display:none; width:64px; height:64px; border-radius:50%; border:2.5px solid var(--primary); background:var(--primary-light); color:var(--primary); align-items:center; justify-content:center; font-weight:800; font-size:1.3rem;" class="wc">
+          𑢹𑣉
+        </div>
       </div>
       <div class="header-right">
         <span id="totalBadge" class="badge"></span>
         <div class="creator-badge" aria-label="Create by 𑢶𑢪𑢫𑢺">
           <div class="creator-avatar">
             <img
-              src="https://i.ibb.co/jkD3yG60/CAF52593-677F-4BC5-A059-BBAD425454BC.jpg"
+              src="./CAF52593-677F-4BC5-A059-BBAD425454BC.jpg"
               alt="Create by 𑢶𑢪𑢫𑢺"
               draggable="false"
               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
@@ -416,6 +424,7 @@
       </div>
     </div>
   </header>
+
 
   <main>
     <div class="controls">
